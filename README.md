@@ -18,6 +18,7 @@
 | ใช้เป็นรายการตรวจที่หน้างานและก่อนส่งมอบ | [04 — Site Inspection Checklist (25 รายการ)](docs/04-site-inspection-checklist.md) |
 | คัดลอกร่างข้อความสำหรับ TOR หรือ Specification | [05 — ตัวอย่างข้อกำหนด TOR (6 หมวด)](docs/05-tor-specification-templates.md) |
 | ดูขอบเขตแหล่งข้อมูล และวิธีแก้ไขคู่มือ | [06 — อ้างอิงและวิธีปรับปรุง](docs/06-sources-and-maintenance.md) |
+| คัดกรอง Mini CoP, CoP, EIA และเตรียมขอบเขตงาน Solar Farm | [07 — การอนุญาตและสิ่งแวดล้อม Solar Farm](docs/07-solar-farm-environmental-permitting.md) |
 
 ## ภาพที่ 1 — สรุป PEA Grid Code 2569
 
@@ -63,6 +64,6 @@
 - ข้อมูลตารางแบบ CSV (UTF-8 BOM เปิดใน Excel ได้) อยู่ใน [`data/`](data/)
 - HTML ต้นฉบับ (แบบ interactive เมื่อเปิดในเบราว์เซอร์) อยู่ใน [`source/`](source/PEA_Grid_Code_2569_Solar_Engineering_Guide.html)
 
-**Revision:** Markdown edition 31 ต.ค. 2569 · เอกสาร HTML ระบุ Rev. 22 ต.ค. 2569
+**Revision:** Markdown อัปเดต 28 พ.ย. 2569 · เอกสาร HTML ต้นฉบับระบุ Rev. 22 ต.ค. 2569
 
 > คำย่อ: **C** = Connection Code · **S** = Service Code · **O** = Operation Code · **PCC** = Point of Common Coupling · **PQM** = Power Quality Meter · **EXL** = Export Limiting Device
