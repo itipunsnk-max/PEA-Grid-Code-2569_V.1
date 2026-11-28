@@ -24,7 +24,7 @@ PQM memory,≥ 30 days,PQM installed,บันทึกไม่สูญหา�
 PQM UPS,≥ 15 minutes,PQM installed,และ auto restart,C Annex 7.2 ข้อ 4.6
 Power quality monitoring,Total installed >1MW,ทุกประเภท,weather may be required for Solar,C 2.4.4
 DC injection,≤0.5% inverter rated current,ทุก inverter,type-test recommended,C 2.9.10
-Grid reconnection,≤5 minutes once grid normal,ทุก inverter,หรือ Ramp Rate ที่ PEA กำหนด,C 2.9.7
+Grid reconnection,โดยเร็วภายใน 5 นาทีหลังโครงข่ายกลับสู่ภาวะปกติ หรือตาม Ramp Rate ที่ กฟภ. กำหนด,ระบบผลิตไฟฟ้าชนิดอินเวอร์เตอร์ที่ปลดวงจรเพราะไฟดับหรือแรงดันอยู่นอกช่วงที่กำหนด,ไม่ใช่เวลารอคงที่ 5 นาที; ตรวจเงื่อนไข กฟภ. รายโครงการ,C 2.9.7 หน้า 16 (PDF หน้า 19)
 Relay CT accuracy,5P20 หรือดีกว่า,ใช้ Protection Relay,ดู CT burden/saturation,C Annex 7.2 ข้อ 2
 Relay VT accuracy,3P หรือดีกว่า,ใช้ Protection Relay,Relay ต้องมี backup supply,C Annex 7.2 ข้อ 2
 IPU/IPS application review,45 วันหลังเอกสารครบ,IPU/IPS,หรือที่ PEA กำหนด,S 3.3.3(2)

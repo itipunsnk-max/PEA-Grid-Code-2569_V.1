@@ -55,7 +55,7 @@
 
 | หัวข้อ | ค่าตามไฟล์สรุป | ใช้เมื่อ / Scope | หมายเหตุ | อ้างอิง |
 | --- | --- | --- | --- | --- |
-| Grid reconnection | ≤5 minutes once grid normal | ทุก inverter | หรือ Ramp Rate ที่ PEA กำหนด | C 2.9.7 |
+| Grid reconnection | โดยเร็วภายใน 5 นาทีหลังโครงข่ายกลับสู่ภาวะปกติ หรือตาม Ramp Rate ที่ กฟภ. กำหนด | ระบบผลิตไฟฟ้าชนิดอินเวอร์เตอร์ที่ปลดวงจรเพราะไฟดับหรือแรงดันอยู่นอกช่วงที่กำหนด | ไม่ใช่เวลารอคงที่ 5 นาที; ตรวจเงื่อนไข กฟภ. รายโครงการ | [C 2.9.7 หน้า 16 (PDF หน้า 19)](https://www.pea.co.th/sites/default/files/users/user10/attachments/691116%20%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2%20%E0%B8%81%E0%B8%9F%E0%B8%A0.%20%E0%B8%9E.%E0%B8%A8.%202569.pdf#page=19) |
 | Relay CT accuracy | 5P20 หรือดีกว่า | ใช้ Protection Relay | ดู CT burden/saturation | C Annex 7.2 ข้อ 2 |
 | Relay VT accuracy | 3P หรือดีกว่า | ใช้ Protection Relay | Relay ต้องมี backup supply | C Annex 7.2 ข้อ 2 |
 
@@ -74,7 +74,7 @@
 
 1. **PQM:** จากข้อมูลต้นฉบับ ใช้เกณฑ์กำลัง Inverter รวม **มากกว่า 250 kW** ไม่ใช่กำลัง DC ของแผง; ขนาด **250 kW พอดี** ไม่เท่ากับ **>250 kW**
 2. **Frequency:** ระวังสับสนระหว่าง *Frequency Ride Through*, *Connection Code Deadband* และ *Operation Code Band* เพราะเป็นข้อกำหนดคนละลักษณะ
-3. **Grid reconnection:** ค่าเวลา `≤5 minutes once grid normal` เป็นข้อความที่ถอดตาม HTML แนบ **ควรตรวจถ้อยคำ/ทิศทางเครื่องหมายใน C ข้อ 2.9.7 โดยตรง** ก่อนระบุใน Setting Sheet หรือ TOR
+3. **Grid reconnection:** ข้อ 2.9.7 กำหนดให้เชื่อมต่อกลับโดยเร็วภายใน 5 นาทีหลังโครงข่ายกลับสู่ภาวะปกติ หรือตาม Ramp Rate ที่ กฟภ. กำหนด จึงไม่ควรระบุเป็นเวลารอคงที่ 5 นาทีใน Setting Sheet หรือ TOR ให้ตรวจเงื่อนไขที่ กฟภ. อนุมัติสำหรับโครงการนั้น
 4. **SCADA/Remote:** ให้ยึดรูปแบบการเชื่อมต่อ Annex 7.1, Annex 7.3 และหนังสืออนุมัติรายโครงการ ไม่ใช้เกณฑ์กำลังเพียงตัวเดียว
 5. **Grid capacity:** ค่า 22/33/115 kV เป็น screening ระดับโครงข่ายที่ต้องให้ กฟภ. ตรวจยืนยัน ไม่ใช่สิทธิการติดตั้งรายโครงการ
 
