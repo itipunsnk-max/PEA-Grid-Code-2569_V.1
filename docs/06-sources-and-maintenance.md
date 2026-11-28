@@ -46,7 +46,8 @@ PEA-Grid-Code-2569/
 │   ├── 03-compliance-matrix.md
 │   ├── 04-site-inspection-checklist.md
 │   ├── 05-tor-specification-templates.md
-│   └── 06-sources-and-maintenance.md
+│   ├── 06-sources-and-maintenance.md
+│   └── 07-solar-farm-environmental-permitting.md
 ├── data/
 │   ├── source-data.json
 │   ├── compliance-matrix.csv

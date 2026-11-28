@@ -78,4 +78,6 @@
 - [ ] Remote Control / SCADA ต้องมีตามรูปแบบโครงการหรือหนังสือ กฟภ. หรือไม่?
 - [ ] มี Drawing, Protection Setting, Test Plan และเอกสารยืนยันก่อน Energize ครบหรือยัง?
 
+> **Solar Farm:** แยกการขอเชื่อมต่อ กฟภ. ออกจากการจดแจ้ง/ขอใบอนุญาต กกพ. และการคัดกรอง EIA ของพื้นที่ ดู [บท 07: Mini CoP, CoP และ EIA](07-solar-farm-environmental-permitting.md) ก่อนล็อกแบบและ TOR
+
 **อ่านต่อ:** [ค่าพิกัดสำคัญ](02-key-thresholds.md) · [Compliance Matrix](03-compliance-matrix.md) · [รูปภาพหน้าหลัก](../README.md)
